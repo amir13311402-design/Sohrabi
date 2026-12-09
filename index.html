@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آتلیه رز | خلق لحظه‌های ماندگار</title>
+  <meta name="description" content="آتلیه عکاسی و فیلمبرداری رز - ثبت لحظه‌های ناب زندگی با نگاه هنری" />
+  
+  <!-- فونت فارسی -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- آیکون‌ها -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ لودر ============ -->
+  <div class="loader" id="loader">
+    <div class="loader-camera">
+      <i class="fa-solid fa-camera"></i>
+    </div>
+    <p>آتلیه رز</p>
+  </div>
+
+  <!-- ============ هدر ============ -->
+  <header class="header" id="header">
+    <div class="container nav-wrap">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-camera-retro"></i></span>
+        <span class="logo-text">آتلیه <b>رز</b></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active">خانه</a>
+        <a href="#portfolio" class="nav-link">نمونه کارها</a>
+        <a href="#about" class="nav-link">درباره ما</a>
+        <a href="#services" class="nav-link">خدمات</a>
+        <a href="#contact" class="nav-link">تماس</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="تغییر تم">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">رزرو نوبت</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="منو">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-shape shape-1"></div>
+      <div class="hero-shape shape-2"></div>
+      <div class="hero-shape shape-3"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="badge"><i class="fa-solid fa-star"></i> بیش از 8 سال تجربه</span>
+        <h1>لحظه‌هایت را<br><span class="gradient-text">هنر جاودانه</span> کن</h1>
+        <p>در آتلیه رز، هر عکس یک داستان است و هر قاب، یک خاطره‌ی بی‌تکرار. با نگاه هنری و تیمی حرفه‌ای، زیباترین لحظه‌های زندگی‌ات را ثبت می‌کنیم.</p>
+        <div class="hero-btns">
+          <a href="#portfolio" class="btn btn-primary">مشاهده نمونه کارها <i class="fa-solid fa-arrow-left"></i></a>
+          <a href="#contact" class="btn btn-outline">رزرو نوبت</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>+500</b><span>پروژه موفق</span></div>
+          <div class="stat"><b>+200</b><span>مشتری راضی</span></div>
+          <div class="stat"><b>8</b><span>سال تجربه</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-img-wrapper">
+          <img src="#" alt="عکاسی حرفه‌ای" />
+          <div class="floating-card card-1">
+            <i class="fa-solid fa-award"></i>
+            <div><b>کیفیت برتر</b><span>جایزه بهترین آتلیه</span></div>
+          </div>
+          <div class="floating-card card-2">
+            <i class="fa-solid fa-heart"></i>
+            <div><b>+۸۰۰</b><span>مشتری خوشحال</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#portfolio" class="scroll-down"><i class="fa-solid fa-chevron-down"></i></a>
+  </section>
+
+  <!-- ============ نمونه کارها ============ -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">گالری آثار</span>
+        <h2>نمونه کارهای <span class="gradient-text">ما</span></h2>
+        <p>گزیده‌ای از زیباترین لحظه‌هایی که برای مشتریانمان ثبت کرده‌ایم</p>
+      </div>
+
+      <div class="portfolio-filter">
+        <button class="filter-btn active" data-filter="all">همه</button>
+        <button class="filter-btn" data-filter="wedding">عروسی</button>
+        <button class="filter-btn" data-filter="portrait">پرتره</button>
+        <button class="filter-btn" data-filter="product">محصول</button>
+        <button class="filter-btn" data-filter="event">رویداد</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <!-- آیتم‌ها با JS هم قابل بارگذاری هستند، ولی نمونه‌ی استاتیک: -->
+        <div class="portfolio-item" data-cat="wedding">
+          <img src="#" alt="عروسی" />
+          <div class="portfolio-overlay">
+            <span class="tag">عروسی</span>
+            <h3>عروسی نیلوفر و امیر</h3>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+        <div class="portfolio-item" data-cat="portrait">
+          <img src="#" alt="پرتره" />
+          <div class="portfolio-overlay">
+            <span class="tag">پرتره</span>
+            <h3>پرتره هنری</h3>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+        <div class="portfolio-item" data-cat="product">
+          <img src="#" alt="محصول" />
+          <div class="portfolio-overlay">
+            <span class="tag">محصول</span>
+            <h3>عکاسی تبلیغاتی</h3>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+        <div class="portfolio-item" data-cat="event">
+          <img src="#" alt="رویداد" />
+          <div class="portfolio-overlay">
+            <span class="tag">رویداد</span>
+            <h3>پوشش مراسم</h3>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+        <div class="portfolio-item" data-cat="wedding">
+          <img src="#" alt="عروسی" />
+          <div class="portfolio-overlay">
+            <span class="tag">عروسی</span>
+            <h3>لحظه‌های ناب</h3>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+        <div class="portfolio-item" data-cat="portrait">
+          <img src="#" alt="پرتره" />
+          <div class="portfolio-overlay">
+            <span class="tag">پرتره</span>
+            <h3>پرتره مردانه</h3>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- ویدیو -->
+      <div class="video-showcase">
+        <div class="video-card">
+          <video controls poster="#">
+            <source src="#" type="video/mp4" />
+          </video>
+          <div class="video-info">
+            <h3>نمایش فیلم عروسی</h3>
+            <p>روایتی سینمایی از عشق شما</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ درباره ما ============ -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-img">
+          <img src="#" alt="درباره آتلیه" />
+        </div>
+        <div class="about-badge">
+          <i class="fa-solid fa-camera"></i>
+          <b>+8 سال</b>
+          <span>تجربه درخشان</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">درباره ما</span>
+        <h2>داستان <span class="gradient-text">آتلیه رز</span></h2>
+        <p>آتلیه رز از سال 1397 با علاقه به هنر عکاسی و فیلمبرداری  تخصصی عروس و داماد آغاز به کار کرد. ما باور داریم هر ثانیه از زندگی ارزش ثبت شدن دارد و هر عکس می‌تواند یک داستان بی‌تکرار را روایت کند.</p>
+        <p>تیم ما متشکل از عکاسان، فیلمبرداران و تدوینگران حرفه‌ای است که با نگاهی نو و تجهیزات به‌روز، زیباترین خاطرات شما را جاودانه می‌کنند.</p>
+        <div class="about-features">
+          <div class="feature"><i class="fa-solid fa-circle-check"></i> تجهیزات حرفه‌ای</div>
+          <div class="feature"><i class="fa-solid fa-circle-check"></i> تیم خلاق</div>
+          <div class="feature"><i class="fa-solid fa-circle-check"></i> تحویل به‌موقع</div>
+          <div class="feature"><i class="fa-solid fa-circle-check"></i> کیفیت تضمینی</div>
+        </div>
+        <a href="#contact" class="btn btn-primary">با ما آشنا شوید</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ خدمات ============ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">خدمات ما</span>
+        <h2>چه کارهایی <span class="gradient-text">انجام می‌دهیم</span></h2>
+        <p>از عکاسی تا فیلمبرداری، همه چیز زیر یک سقف</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-ring"></i></div>
+          <h3>عکاسی عروسی</h3>
+          <p>ثبت لحظه‌های تکرارنشدنی روز عروسی با نگاهی هنری و سینمایی.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-user"></i></div>
+          <h3>عکاسی پرتره</h3>
+          <p>پرتره‌های حرفه‌ای برای مصاحبه، پروفایل و برند شخصی.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-video"></i></div>
+          <h3>فیلمبرداری</h3>
+          <p>فیلمبرداری سینمایی با تدوین حرفه‌ای و موسیقی اختصاصی.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-camera"></i></div>
+          <h3>عکاسی محصول</h3>
+          <p>عکاسی تبلیغاتی محصولات برای فروشگاه‌ها و برندها.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-baby"></i></div>
+          <h3>عکاسی نوزاد</h3>
+          <p>ثبت روزهای اول زندگی نوزاد با دکوراسیون خاص و ایمن.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-building"></i></div>
+          <h3>پوشش رویداد</h3>
+          <p>پوشش کامل همایش، جشن و مراسم رسمی با تیم مجرب.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-section">
+    <div class="container cta-box">
+      <h2>آماده‌اید لحظه‌هایتان را جاودانه کنیم؟</h2>
+      <p>همین حالا نوبت خود را رزرو کنید و از تخفیف ویژه مشتریان جدید بهره‌مند شوید.</p>
+      <div class="cta-btns">
+        <a href="tel:+989121234567" class="btn btn-primary"><i class="fa-solid fa-phone"></i> تماس فوری</a>
+        <a href="#contact" class="btn btn-outline-light">رزرو آنلاین</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ قیمت‌ها ============ -->
+<section class="pricing section" id="pricing">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">تعرفه‌ها</span>
+      <h2>پکیج‌های <span class="gradient-text">خدمات</span></h2>
+      <p>پکیج مناسب خودت رو انتخاب کن</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3>اقتصادی</h3>
+        <div class="price">۲.۵ <span>میلیون</span></div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> عکاسی ۲ ساعته</li>
+          <li><i class="fa-solid fa-check"></i> ۵۰ عکس ادیت شده</li>
+          <li><i class="fa-solid fa-check"></i> تحویل ۷ روزه</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">انتخاب</a>
+      </div>
+      <div class="pricing-card featured">
+        <span class="popular">پیشنهاد ویژه</span>
+        <h3>حرفه‌ای</h3>
+        <div class="price">۴.۵ <span>میلیون</span></div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> عکاسی ۴ ساعته</li>
+          <li><i class="fa-solid fa-check"></i> ۱۰۰ عکس ادیت شده</li>
+          <li><i class="fa-solid fa-check"></i> فیلم کوتاه ۳ دقیقه‌ای</li>
+          <li><i class="fa-solid fa-check"></i> تحویل ۵ روزه</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">انتخاب</a>
+      </div>
+      <div class="pricing-card">
+        <h3>لوکس</h3>
+        <div class="price">۷ <span>میلیون</span></div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> عکاسی تمام روز</li>
+          <li><i class="fa-solid fa-check"></i> ۲۰۰ عکس ادیت شده</li>
+          <li><i class="fa-solid fa-check"></i> فیلم سینمایی</li>
+          <li><i class="fa-solid fa-check"></i> آلبوم چاپی</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">انتخاب</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ تماس ============ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">تماس با ما</span>
+        <h2>در <span class="gradient-text">ارتباط</span> باشید</h2>
+        <p>برای رزرو نوبت یا هر سوالی، ما در کنار شماییم</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div><h4>آدرس آتلیه</h4><p>اصفهان ، شهرستان فریدن ، شهر داران ، خیابان خیابانشهید بهشتی ، جنب بانک توسعه تعاون ، داخل پاساژ ، واحد سه</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div><h4>شماره تماس</h4><p><a href="tel:+989121234567">09334182868</a></p><p><a href="tel:+982188776655">09931622053</a></p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div><h4>ایمیل</h4><p><a href="mailto:info@sohrabi-atelier.ir">amir13311402@gmail.com</a></p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+            <div><h4>ساعات کاری</h4><p>شنبه تا پنجشنبه: ۹ صبح - ۸ شب</p><p>جمعه: با هماهنگی قبلی</p></div>
+          </div>
+          <div class="socials">
+            <a href="#" aria-label="اینستاگرام"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="تلگرام"><i class="fa-brands fa-telegram"></i></a>
+            <a href="#" aria-label="واتساپ"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" aria-label="یوتیوب"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        
+  <!-- ============ فوتر ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-camera-retro"></i></span>
+          <span class="logo-text">آتلیه <b>رز</b></span>
+        </a>
+        <p>ثبت لحظه‌های ناب زندگی با نگاهی هنری و تیمی حرفه‌ای.</p>
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>دسترسی سریع</h4>
+        <a href="#home">خانه</a>
+        <a href="#portfolio">نمونه کارها</a>
+        <a href="#about">درباره ما</a>
+        <a href="#services">خدمات</a>
+        <a href="#contact">تماس</a>
+      </div>
+      <div class="footer-links">
+        <h4>خدمات</h4>
+        <a href="#">عکاسی عروسی</a>
+        <a href="#">پرتره</a>
+        <a href="#">فیلمبرداری</a>
+        <a href="#">عکاسی محصول</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 1405 آتلیه رز - تمامی حقوق محفوظ است.</p>
+    </div>
+  </footer>
+
+  <!-- دکمه بازگشت به بالا -->
+  <button class="scroll-top" id="scrollTop" aria-label="بازگشت به بالا">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- لایت‌باکس -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+    <img src="" alt="نمایش" id="lightboxImg" />
+  </div>
+
+  <!-- هاله نور دنبال‌کننده موس -->
+<div class="mouse-glow" id="mouseGlow"></div>
+<div class="mouse-dot" id="mouseDot"></div>
+
+<!-- ============ پس‌زمینه شناور ============ -->
+<div class="bg-shapes">
+  <i class="fa-solid fa-camera bg-shape shape-a"></i>
+  <i class="fa-solid fa-ring bg-shape shape-b"></i>
+  <i class="fa-solid fa-aperture bg-shape shape-c"></i>
+  <i class="fa-solid fa-film bg-shape shape-d"></i>
+  <i class="fa-solid fa-image bg-shape shape-e"></i>
+  <i class="fa-solid fa-star bg-shape shape-f"></i>
+</div>
+
+<!-- ============ ذرات نور طلایی ============ -->
+<div class="particles-bg">
+  <div class="particle p1"></div>
+  <div class="particle p2"></div>
+  <div class="particle p3"></div>
+  <div class="particle p4"></div>
+  <div class="particle p5"></div>
+  <div class="particle p6"></div>
+  <div class="particle p7"></div>
+  <div class="particle p8"></div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
